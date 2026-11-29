@@ -1,0 +1,122 @@
+{
+  "gsm8k_train_00015": {
+    "correct_answer": "448000",
+    "reference_solution": "He sold each DVD for 6*2.5=$<<6*2.5=15>>15\nSo he makes a profit of 15-6=$<<15-6=9>>9\nSo each day he makes a profit of 9*500=$<<9*500=4500>>4500\nSo he makes 4500*5=$<<4500*5=22500>>22,500\nHe makes 22,500*20=$<<22500*20=450000>>450,000\nThen after the cost of creating the movie he has a profit of 450,000-2000=$<<450000-2000=448000>>448,000\n#### 448000",
+    "source_split": "train",
+    "source_row_zero_based": 15
+  },
+  "gsm8k_train_00961": {
+    "correct_answer": "2475",
+    "reference_solution": "Johnny TV makes 25/100*220=<<25/100*220=55>>55 more movies than L&J Productions each year.\nThe total number of movies that Johnny TV makes in a year is 220+55=<<220+55=275>>275\nTogether, Johnny TV and L&J Productions make 275+220=<<275+220=495>>495 movies in a year.\nIn five years, the two companies make 495*5=<<495*5=2475>>2475 movies.\n#### 2475",
+    "source_split": "train",
+    "source_row_zero_based": 961
+  },
+  "gsm8k_train_00966": {
+    "correct_answer": "192",
+    "reference_solution": "To get the number of people at Taylor's party, we'll assume there were n people at his party.\nThe total number of people at Ryan's party is 4*n, four times the number of attendees at Taylor's party.\nCombined, there were 4n+n = 240 people at both parties.\nThis translates to 5n=240.\nThe total number of people at Taylor's party is n=240/5\nThere were n=<<48=48>>48 people at Taylor's party.\nSince Ryan's party was 4 times as huge as Taylor's party, at Ryan's party, there were 48*4 = <<48*4=192>>192 people.\n#### 192",
+    "source_split": "train",
+    "source_row_zero_based": 966
+  },
+  "gsm8k_train_01290": {
+    "correct_answer": "24",
+    "reference_solution": "First find the number of gallons of blue paint by multiplying the gallons of green paint by the ratio between the blue and green paint: 1 blue gallon/2 green gallons * 6 gallons = 3 gallons\nThen find the number of gallons of white paint by multiplying the gallons of green paint by the ratio between the white and green paint: 5 white gallons/2 green gallons * 6 gallons = 15 gallons\nThen add the number of gallons of each color to find the total number of gallons of paint: 6 gallons + 3 gallons + 15 gallons = <<6+3+15=24>>24 gallons\n#### 24",
+    "source_split": "train",
+    "source_row_zero_based": 1290
+  },
+  "gsm8k_train_01578": {
+    "correct_answer": "45",
+    "reference_solution": "Each plastic chair costs $55/5 = $<<55/5=11>>11.\nTwo chairs cost $11 x 2 = $<<11*2=22>>22.\nA portable table costs $11 x 3 = $<<11*3=33>>33.\nManny has to pay a total of $22 + $33 = $<<22+33=55>>55.\nThus, Manny will be left with $100 - $55 = $<<100-55=45>>45.\n#### 45",
+    "source_split": "train",
+    "source_row_zero_based": 1578
+  },
+  "gsm8k_train_02040": {
+    "correct_answer": "2",
+    "reference_solution": "There are 22 pieces of pizza because 14 plus 8 equals <<14+8=22>>22.\nThey have eaten 18 pieces of pizza because 9 plus 9 equals <<9+9=18>>18.\nThere are 4 pieces of pizza left because 22 minus 18 equals <<22-18=4>>4.\nThere are 2 pieces per person because 4 divided by 2 equals <<4/2=2>>2.\n#### 2",
+    "source_split": "train",
+    "source_row_zero_based": 2040
+  },
+  "gsm8k_train_02296": {
+    "correct_answer": "304",
+    "reference_solution": "3 * (16 * 5) = <<3*(16*5)=240>>240 square feet\n2 * (8 * 4) = <<2*(8*4)=64>>64 square feet\n240 + 64 = <<240+64=304>>304 square feet\nThe gardens have a total of 304 square feet.\n#### 304",
+    "source_split": "train",
+    "source_row_zero_based": 2296
+  },
+  "gsm8k_train_02408": {
+    "correct_answer": "210",
+    "reference_solution": "The international charge cost $3.50 x 10 = <<3.50*10=35>>35.\nTherefore, Emmanuel's bill for December is $175 + 35 = $<<175+35=210>>210.\n#### 210",
+    "source_split": "train",
+    "source_row_zero_based": 2408
+  },
+  "gsm8k_train_02829": {
+    "correct_answer": "9",
+    "reference_solution": "1 hour is 60 minutes so 3 hours is 3*60 = <<3*60=180>>180 minutes\nThree-quarters of 180 minutes is (3/4)*180 = <<(3/4)*180=135>>135 minutes\nHe spends 15 minutes on 1 page so he will spend 135 minutes on 135/15 = <<135/15=9>>9 pages\n#### 9",
+    "source_split": "train",
+    "source_row_zero_based": 2829
+  },
+  "gsm8k_train_02844": {
+    "correct_answer": "10",
+    "reference_solution": "Let's let \"x\" be the original number of dolls in Lucy's doll collection.\nThen, 2 dolls equals an increase of 25%, and this can be written as x*0.25=<<2=2>>2.\nSolving for x we get x=2/0.25=<<2/0.25=8>>8 dolls in Lucy's original collection.\nAfter the gift of two new dolls, Lucy's collection contains 8+2=<<8+2=10>>10 dolls.\n#### 10",
+    "source_split": "train",
+    "source_row_zero_based": 2844
+  },
+  "gsm8k_train_03502": {
+    "correct_answer": "20",
+    "reference_solution": "Spike hunts 3 * 5 = <<3*5=15>>15 crickets in the afternoon and evening.\nHence, he hunts 5 + 15 = <<5+15=20>>20 crickets per day.\n#### 20",
+    "source_split": "train",
+    "source_row_zero_based": 3502
+  },
+  "gsm8k_train_04163": {
+    "correct_answer": "40",
+    "reference_solution": "He spends 3*20=$<<3*20=60>>60 on the shares.\nHe sells 10 for 10*4=$<<10*4=40>>40.\nHe sells the other 20-10=<<20-10=10>>10 for a higher valuation.\nTheir price was 3*2=$<<3*2=6>>6.\nSo he got 10*6=$<<10*6=60>>60 from those.\nSo in total, he got 60+40=$<<60+40=100>>100.\nSo his profit was 100-60=$<<100-60=40>>40.\n#### 40",
+    "source_split": "train",
+    "source_row_zero_based": 4163
+  },
+  "gsm8k_train_04503": {
+    "correct_answer": "32",
+    "reference_solution": "Both cakes use 8 egg whites so she would typically use 2*8 = <<8*2=16>>16 egg whites\n2 tablespoons of aquafaba is equivalent to 1 egg white and she needs 16 egg whites to that's 2*16 = <<2*16=32>>32 tablespoons of aquafaba\n#### 32",
+    "source_split": "train",
+    "source_row_zero_based": 4503
+  },
+  "gsm8k_train_04781": {
+    "correct_answer": "1",
+    "reference_solution": "Joseph travels for 50 * 2.5 = <<50*2.5=125>>125 miles.\nKyle travels for 62 * 2 = <<62*2=124>>124 miles.\nJoseph drives for 125 - 124 = <<125-124=1>>1 mile more than Kyle.\n#### 1",
+    "source_split": "train",
+    "source_row_zero_based": 4781
+  },
+  "gsm8k_train_05084": {
+    "correct_answer": "10400",
+    "reference_solution": "If on a tough week she sells half what she sells on a good week, then on a good week she sells 800*2 = <<800*2=1600>>1600 dollars.\nIf she had 5 good weeks, the amount is 5*1600 = <<5*1600=8000>>8000 dollars.\nDuring the 3 tough weeks, she sells 3*800 = <<3*800=2400>>2400 dollars.\nThe total amount she sold in both weeks is 2400+8000 = <<2400+8000=10400>>10400 dollars.\n#### 10400",
+    "source_split": "train",
+    "source_row_zero_based": 5084
+  },
+  "gsm8k_train_05596": {
+    "correct_answer": "8800",
+    "reference_solution": "If there were 4000 whales in the sea three years ago, and their number doubled this year, then there are 2*4000 = <<4000*2=8000>>8000 whales in the sea this year.\nIf the predictions come true, there will be 8000+800 = <<8000+800=8800>>8800 whales in the water next year.\n#### 8800",
+    "source_split": "train",
+    "source_row_zero_based": 5596
+  },
+  "gsm8k_train_06399": {
+    "correct_answer": "5000",
+    "reference_solution": "The total length for the fifty fences is 50*500 = <<50*500=25000>>25000 meters.\nIf Emmalyn charged twenty cents to paint a meter of a fence, the total income she got from painting the fences is $0.20*25000 =$5000\n#### 5000",
+    "source_split": "train",
+    "source_row_zero_based": 6399
+  },
+  "gsm8k_train_06597": {
+    "correct_answer": "26",
+    "reference_solution": "At the beginning, Jacob had 8 fish\nAlex had 7 * 8 = <<7*8=56>>56 fish\nAfter knocking the bucket over, Alex was left with 56 - 23 = <<56-23=33>>33 fish left.\nThe final amount caught by Jacob to beat Alex by 1 fish is 33 +1 = <<33+1=34>>34 fish.\nThen Jacob needs to catch 34 - 8 = <<34-8=26>>26 fish more.\n#### 26",
+    "source_split": "train",
+    "source_row_zero_based": 6597
+  },
+  "gsm8k_train_06815": {
+    "correct_answer": "144",
+    "reference_solution": "There are twice as many zebra enclosures, so there must be 4 tiger enclosures * 2 = <<4*2=8>>8 zebra enclosures.\nThis means there are 8 zebra enclosures * 3 = <<8*3=24>>24 giraffe enclosures.\nIn the tiger enclosures, there are 4 tiger enclosures * 4 = <<4*4=16>>16 tigers.\nIn the zebra enclosures, there are 8 zebra enclosures * 10 zebras = <<8*10=80>>80 zebras.\nIn the giraffe enclosures, there are 24 giraffe enclosures * 2 giraffes = <<24*2=48>>48 giraffes.\nSo in total, there are 16 tigers + 80 zebras + 48 giraffes = <<16+80+48=144>>144 animals in the zoo.\n#### 144",
+    "source_split": "train",
+    "source_row_zero_based": 6815
+  },
+  "gsm8k_train_07422": {
+    "correct_answer": "4",
+    "reference_solution": "First, figure out how much punch was left in the bowl before Mark refilled it by subtracting the 12 gallons he added from the bowl's total capacity: 16 - 12 = <<16-12=4>>4 gallons\nNext, figure out how much punch was in the bowl before Sally came along: 4 + 2 = <<4+2=6>>6 gallons.\nNext, figure out how much punch was in the bowl before Mark started to refill it: 6 - 4 = <<6-4=2>>2 gallons\nFinally, multiply that amount by 2 to find out how much punch there was before the cousin drank half: 2 * 2 = <<4=4>>4 gallons\n#### 4",
+    "source_split": "train",
+    "source_row_zero_based": 7422
+  }
+}

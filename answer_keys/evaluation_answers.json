@@ -1,0 +1,602 @@
+{
+  "gsm8k_test_00003": {
+    "correct_answer": "540",
+    "reference_solution": "He sprints 3*3=<<3*3=9>>9 times\nSo he runs 9*60=<<9*60=540>>540 meters\n#### 540",
+    "source_split": "test",
+    "source_row_zero_based": 3
+  },
+  "gsm8k_test_00014": {
+    "correct_answer": "60",
+    "reference_solution": "There are 20 x 20/100 = <<20*20/100=4>>4 students who enrolled in contemporary dance.\nSo, 20 - 4 = <<20-4=16>>16 students are enrolled in either jazz or hip-hop dance.\nThere are 16 x 25/100 = <<16*25/100=4>>4 students who enrolled in jazz dance.\nHence, 16 - 4 = <<16-4=12>>12 students enrolled in hip-hop dance.\nThis is 12/20 x 100% = 60% of the entire students.\n#### 60",
+    "source_split": "test",
+    "source_row_zero_based": 14
+  },
+  "gsm8k_test_00018": {
+    "correct_answer": "7",
+    "reference_solution": "She eats 3 eggs every day and there are 7 days in a week so she eats 3*7 = <<3*7=21>>21 eggs a week\nAfter 4 weeks she will have eaten 4*21 = <<4*21=84>>84 eggs\nThere are 12 eggs in 1 dozen and she'll eat 84 eggs so that's 84/12 = <<84/12=7>>7 dozen eggs\n#### 7",
+    "source_split": "test",
+    "source_row_zero_based": 18
+  },
+  "gsm8k_test_00035": {
+    "correct_answer": "9",
+    "reference_solution": "He scored 4*.25=<<4*.25=1>>1 point more in the second 20 minutes\nSo he scored 4+1=<<4+1=5>>5 points in the second 20 minutes\nSo in total, he scored 4+5=<<4+5=9>>9 points in the 40 minutes\n#### 9",
+    "source_split": "test",
+    "source_row_zero_based": 35
+  },
+  "gsm8k_test_00064": {
+    "correct_answer": "300",
+    "reference_solution": "To find miles per gallon divide 100 miles / 4 gallons = <<100/4=25>>25 miles per gallon\nTo find how far Olivia can go on a single tank, multiply 25 miles per gallon x 12 gallons = <<25*12=300>>300 miles\n#### 300",
+    "source_split": "test",
+    "source_row_zero_based": 64
+  },
+  "gsm8k_test_00068": {
+    "correct_answer": "36",
+    "reference_solution": "There are twice as many boys as girls, so if there are 60 girls, there are 2*60 = <<2*60=120>>120 boys\nThere are 120 + 60 = <<120+60=180>>180 students in total\nIf there are 5 students to each teacher, then 180 students would need 180/5 = <<180/5=36>>36 teachers\n#### 36",
+    "source_split": "test",
+    "source_row_zero_based": 68
+  },
+  "gsm8k_test_00078": {
+    "correct_answer": "6",
+    "reference_solution": "Find how many packages of 3 would be needed which is 18 ÷ 3 = <<18/3=6>>6.\nThe cost of using packages of 3 is 6 × $2.50 = $<<6*2.5=15>>15.\nFind how many packages of 2 would be needed which is 18 ÷ 2 = <<18/2=9>>9.\nThe cost of using packages of 2 is 9 × $1 = $<<9*1=9>>9.\nVincent would save $15 - $9 = $<<15-9=6>>6.\n#### 6",
+    "source_split": "test",
+    "source_row_zero_based": 78
+  },
+  "gsm8k_test_00081": {
+    "correct_answer": "17",
+    "reference_solution": "The total number of stickers is 10 + 21 + 23 = <<10+21+23=54>>54.\nThe number of stickers given away and used on the greeting card is 9 + 28 = <<9+28=37>>37.\nCharlie has 54 − 37 = 17 stickers left.\n#### 17",
+    "source_split": "test",
+    "source_row_zero_based": 81
+  },
+  "gsm8k_test_00106": {
+    "correct_answer": "72",
+    "reference_solution": "The walls subtract 2*1=<<2*1=2>>2 inches from each dimension\nSo each box has 5-2=<<5-2=3>>3 inch width\nIt also has a 6-2=<<6-2=4>>4 inch height\nFinally, it has a 4-2=<<4-2=2>>2 inch depth\nSo the inner volume of one box is 4*3*2=<<4*3*2=24>>24 cubic inches\nSo in total the inner volume of the 3 boxes is 3*24=<<3*24=72>>72 cubic inches\n#### 72",
+    "source_split": "test",
+    "source_row_zero_based": 106
+  },
+  "gsm8k_test_00109": {
+    "correct_answer": "28",
+    "reference_solution": "Gas is $3.00 a gallon and they buy 10 gallons of gas so that's 3*10 = $<<3*10=30.00>>30.00\nThe app is offering $0.20 cashback per gallon and they buy 10 gallons so that's .20*10 = $<<0.20*10=2.00>>2.00\nThey spent $30.00 on gas and their app is offering them $2.00 cashback so they spent 30-2 = $<<30-2=28.00>>28.00 per gallon\n#### 28",
+    "source_split": "test",
+    "source_row_zero_based": 109
+  },
+  "gsm8k_test_00151": {
+    "correct_answer": "5",
+    "reference_solution": "There were 10 bike tires to fill up because 2 times 5 equals <<2*5=10>>10.\nThere were 9 tricycle tires to fill up because 3 times 3 equals <<3*3=9>>9.\nThere was one unicycle tire to fill up because 1 times 1 equals 1.\nThere were 20 total tires to fill up because 10 plus 9 plus 1 equals <<10+9+1=20>>20.\nShe made $5 because 20 times .25 equals <<20*.25=5>>5.\n#### 5",
+    "source_split": "test",
+    "source_row_zero_based": 151
+  },
+  "gsm8k_test_00165": {
+    "correct_answer": "77",
+    "reference_solution": "First, let’s look at the total cost of computer equipment: 1090 + 157 + 74 + 102 = <<1090+157+74+102=1423>>1423 euros\nLet us now calculate what is left for the garment: 1500 - 1423 = <<1500-1423=77>>77 euros\n#### 77",
+    "source_split": "test",
+    "source_row_zero_based": 165
+  },
+  "gsm8k_test_00188": {
+    "correct_answer": "50",
+    "reference_solution": "Each bag of wheat cost the trader $20+$2=$<<20+2=22>>22 (taking transportation costs into account)\nEach bag of wheat was sold for $30 each giving a profit of $30-$22=$<<30-22=8>>8 on each bag\nSince a total of $400 profit was made, the total number of bags sold is $400/$8=<<400/8=50>>50 bags\n#### 50",
+    "source_split": "test",
+    "source_row_zero_based": 188
+  },
+  "gsm8k_test_00194": {
+    "correct_answer": "10",
+    "reference_solution": "Violetta is going to pay 5 * 2 = $<<5*2=10>>10 for the crayons she wants.\nIf she pays $20, she will get 20 - 10 = $<<20-10=10>>10 of change.\n#### 10",
+    "source_split": "test",
+    "source_row_zero_based": 194
+  },
+  "gsm8k_test_00195": {
+    "correct_answer": "12",
+    "reference_solution": "A pen costs $1.20 + $0.30 = $<<1.20+0.30=1.50>>1.50.\nSo, 8 pens cost $1.50 x 8 = $<<8*1.5=12>>12.\n#### 12",
+    "source_split": "test",
+    "source_row_zero_based": 195
+  },
+  "gsm8k_test_00206": {
+    "correct_answer": "860",
+    "reference_solution": "In the first part, Micheal did 5 * 25 = <<5*25=125>>125 kilometers every week.\nHe did that for four weeks, which means he made during that time 125 * 4 = <<125*4=500>>500 kilometers.\nAfter that, he made 2 * 60 = <<2*60=120>>120 kilometers a week.\nAnd Micheal did that for three weeks, so he rode 120 * 3 = <<120*3=360>>360 kilometers during that time.\nIn total Micheal did 500 + 360 = <<500+360=860>>860 kilometers.\n#### 860",
+    "source_split": "test",
+    "source_row_zero_based": 206
+  },
+  "gsm8k_test_00208": {
+    "correct_answer": "76",
+    "reference_solution": "On Monday she bought 4 cakes\nOn Tuesday she bought 4*3=<<4*3=12>>12 cakes\nOn Wednesday she bought 12*5=<<12*5=60>>60 cakes\nRose bought a total of 4+12+60= <<4+12+60=76>>76 cakes during the three days\n#### 76",
+    "source_split": "test",
+    "source_row_zero_based": 208
+  },
+  "gsm8k_test_00213": {
+    "correct_answer": "250",
+    "reference_solution": "On the second day, she counted 100+50 = <<100+50=150>>150 customers.\nThe total for the first two days is 150+100 = <<150+100=250>>250 customers.\nIf the total count for three days was 500, she counted 500-250 = <<500-250=250>>250 customers on the third day.\n#### 250",
+    "source_split": "test",
+    "source_row_zero_based": 213
+  },
+  "gsm8k_test_00222": {
+    "correct_answer": "140",
+    "reference_solution": "First find the number of petunias Andy plants: 90 flowers - 40 = <<90-40=50>>50 flowers\nThen add the number of each kind of flower he plants to find the total number: 50 flowers + 90 flowers = <<50+90=140>>140 flowers\n#### 140",
+    "source_split": "test",
+    "source_row_zero_based": 222
+  },
+  "gsm8k_test_00229": {
+    "correct_answer": "21",
+    "reference_solution": "When Ashlyn found out that 30% of the melons were ready, she took home 30/100 *120 = <<30/100*120=36>>36 watermelons.\nThe number of watermelons remaining on the farm is 120-36 =<<120-36=84>>84\nWhen she returned two weeks later, she found that 3/4*84 = <<3/4*84=63>>63 were ready for harvest,\nThe number of watermelons that were not ready is 84-63 =<<84-63=21>>21\n#### 21",
+    "source_split": "test",
+    "source_row_zero_based": 229
+  },
+  "gsm8k_test_00254": {
+    "correct_answer": "84",
+    "reference_solution": "Anne went down the slide 30% less than Mitchel who went down 30 times so that's .30*30 = <<30*.01*30=9>>9 times less\nMitchel went down 30 times and Anne went down 9 times less than him for a total of 30-9 = <<30-9=21>>21 times\nRobert went down the slide 4 times as much as Anne, who went down 21 times so Robert went down the slide 4*21 = <<4*21=84>>84 times\n#### 84",
+    "source_split": "test",
+    "source_row_zero_based": 254
+  },
+  "gsm8k_test_00266": {
+    "correct_answer": "118000",
+    "reference_solution": "Mr. Tan paid $400 000 x 3/100 = $12 000 for the transfer fees.\nHe paid $400 000 x 5/100 = $20 000 for the brokerage fee.\nSo, Mr. Tan paid a total of $12 000 + $20 000 + $250 000 = $282 000 for the transfer, brokerage, and loan fees.\nHence, Mr. Tan's net proceeds is $400 000 - $282 000 = $118 000.\n#### 118000",
+    "source_split": "test",
+    "source_row_zero_based": 266
+  },
+  "gsm8k_test_00274": {
+    "correct_answer": "3200",
+    "reference_solution": "The total amount of money she used to buy the tomato seeds is 20 packets * $40/packet = $<<20*40=800>>800\nThe celery seeds cost her 80 packets * $30/packet = $<<80*30=2400>>2400\nFor the seeds, Mrs. Rylan paid $2400 + $800 = $<<2400+800=3200>>3200\n#### 3200",
+    "source_split": "test",
+    "source_row_zero_based": 274
+  },
+  "gsm8k_test_00286": {
+    "correct_answer": "90",
+    "reference_solution": "Her quarters are worth 5 * 25 = <<5*25=125>>125 cents.\nThe dimes are worth 2 * 10 = <<2*10=20>>20 cents\nKelly has a total of 125 + 20 = <<125+20=145>>145 cents\nAfter buying the can of pop, Kelly will have 145 - 55 = <<145-55=90>>90 cents left.\n#### 90",
+    "source_split": "test",
+    "source_row_zero_based": 286
+  },
+  "gsm8k_test_00342": {
+    "correct_answer": "87",
+    "reference_solution": "Her friend gave her 24 outfits and she received twice as many at the baby shower so she received 2*24 = 48 baby outfits\nHer friend gave her 24 outfits, she received 48 at the baby shower and her mom gave her another 15 for a total of 24+48+15 = <<24+48+15=87>>87 baby outfits\n#### 87",
+    "source_split": "test",
+    "source_row_zero_based": 342
+  },
+  "gsm8k_test_00347": {
+    "correct_answer": "36",
+    "reference_solution": "The total price of the 2 shirts is $30 x 2 = $<<30*2=60>>60.\nThe total discount on the 2 shirts is $60 x 0.40 = $<<60*0.40=24>>24.\nTherefore, the total amount Davos paid for the 2 shirts is $60 - $24 = $<<60-24=36>>36.\n#### 36",
+    "source_split": "test",
+    "source_row_zero_based": 347
+  },
+  "gsm8k_test_00385": {
+    "correct_answer": "16",
+    "reference_solution": "The 50 person choir is 50% female, so if the performance is just women there will be 52/2=26 people performing.\nIf half of those people can't make it to the performance, then there will be 26/2= <<26/2=13>>13 people performing.\nWhen the 3 teachers decide to participate, the performance now has 13+3=<<13+3=16>>16 people singing.\n#### 16",
+    "source_split": "test",
+    "source_row_zero_based": 385
+  },
+  "gsm8k_test_00390": {
+    "correct_answer": "12",
+    "reference_solution": "Monica is has 6 gifts for family + 4 gifts for friends + 2 gifts for teachers = <<6+4+2=12>>12 gifts to wrap.\nHer ribbon can be divided equally 144 inches of ribbon / 12 gifts = <<144/12=12>>12 inches of ribbon per gift.\n#### 12",
+    "source_split": "test",
+    "source_row_zero_based": 390
+  },
+  "gsm8k_test_00391": {
+    "correct_answer": "15",
+    "reference_solution": "The total ratio representing the number of popsicles that Betty and sam have is 5+6 = <<5+6=11>>11.\nSince Betty has 5/11 of the total number of popsicles they have together, she has 5/11*165 = <<5/11*165=75>>75 popsicles.\nSam has 165-75 = <<165-75=90>>90 popsicles.\nSam has 90-75 = <<90-75=15>>15 more popsicles than Betty.\n#### 15",
+    "source_split": "test",
+    "source_row_zero_based": 391
+  },
+  "gsm8k_test_00396": {
+    "correct_answer": "3",
+    "reference_solution": "First find how many slices 1/3 of the pizza is by multiplying 1/3 by the total number of slices: 12 slices * 1/3 = <<12*1/3=4>>4 slices\nDo the same thing to find how many slices 1/4 of the pizza is: 12 slices * 1/4 = <<12*1/4=3>>3 slices\nThen subtract the slices each of the three people ate to find the remaining number of slices: 12 slices - 4 slices - 3 slices - 2 slices = <<12-4-3-2=3>>3 slices\n#### 3",
+    "source_split": "test",
+    "source_row_zero_based": 396
+  },
+  "gsm8k_test_00425": {
+    "correct_answer": "150",
+    "reference_solution": "Lillian has 3 store-bought + 3 self-made bird feeders = <<3+3=6>>6 bird feeders in all.\nLillian first notices each bird feeder attracts 20 birds, 6 x 20 = <<6*20=120>>120 birds.\nThen Lillian notices that her 3 self-made bird feeders attract 10 more birds each, 10 x 3 = <<10*3=30>>30 extra birds.\nEach day Lillian can expect to see 120 + 30 = <<120+30=150>>150 birds in her garden.\n#### 150",
+    "source_split": "test",
+    "source_row_zero_based": 425
+  },
+  "gsm8k_test_00428": {
+    "correct_answer": "26",
+    "reference_solution": "The food caterer prepared an additional 36/2 = <<36/2=18>>18 hot dogs.\nAltogether, he prepared 36 + 18 = <<36+18=54>>54 hotdogs.\nIf 40 people wanted seconds, he would have needed 40 x 2 = <<40*2=80>>80 hot dogs.\n80 - 54 = <<80-54=26>>26 people did not get second hotdogs.\n#### 26",
+    "source_split": "test",
+    "source_row_zero_based": 428
+  },
+  "gsm8k_test_00437": {
+    "correct_answer": "7",
+    "reference_solution": "There are a total of 34 + 22 = <<34+22=56>>56 oranges.\nSitti, Juris, and 6 other friends will divide them equally which means there are 2 + 6 = <<2+6=8>>8 of them sharing.\nSo, each one will get 56 oranges / 8 people = <<56/8=7>>7 oranges/person\n#### 7",
+    "source_split": "test",
+    "source_row_zero_based": 437
+  },
+  "gsm8k_test_00460": {
+    "correct_answer": "84",
+    "reference_solution": "Grayson earns 2 * 3 = <<2*3=6>>6 cents from soda cans a week.\nShe earns 3 * 5 = <<3*5=15>>15 cents from water bottles a week.\nThus, she earns 6 + 15 = <<6+15=21>>21 cents from recycling each week.\nIn a four week month, she earns 21 * 4 = <<21*4=84>>84 cents from recycling.\n#### 84",
+    "source_split": "test",
+    "source_row_zero_based": 460
+  },
+  "gsm8k_test_00478": {
+    "correct_answer": "621",
+    "reference_solution": "The number of employees is 3 groups * 200 employees/group = <<3*200=600>>600 employees.\nThe number of tour guides is 3 groups * 7 guides/group = <<3*7=21>>21 guides.\nThe total number of people going on this tour is 600 employees + 21 guides = <<600+21=621>>621 people.\n#### 621",
+    "source_split": "test",
+    "source_row_zero_based": 478
+  },
+  "gsm8k_test_00492": {
+    "correct_answer": "32",
+    "reference_solution": "The cost of the family-size pizza is 3 x $8 = $<<3*8=24>>24.\nTherefore, Sally spends $8 + $24 = $<<8+24=32>>32 in all.\n#### 32",
+    "source_split": "test",
+    "source_row_zero_based": 492
+  },
+  "gsm8k_test_00493": {
+    "correct_answer": "25",
+    "reference_solution": "Buy one get one free means she gets 2 packs for the price of 1 and she has a $2.00 coupon, so the razors will cost her $4-$2 = $2.00\nEach pack has 4 razors and she buys 2 packs for a total of 4*2 = <<4*2=8>>8 razors\nThe razors cost $2.00 and she bought 8 so that means each razor costs $2.00/8 = $<<2/8=0.25>>0.25 each\n#### 25",
+    "source_split": "test",
+    "source_row_zero_based": 493
+  },
+  "gsm8k_test_00495": {
+    "correct_answer": "200",
+    "reference_solution": "She works 8 hours every day and she sets a timer to walk 5 minutes every hour for a total of 8*5 = <<8*5=40>>40 minutes of walking\nIf she walks 40 minutes a day while at the office then over 5 days she walks 40*5 = <<40*5=200>>200 minutes\n#### 200",
+    "source_split": "test",
+    "source_row_zero_based": 495
+  },
+  "gsm8k_test_00504": {
+    "correct_answer": "2",
+    "reference_solution": "The green apple gum cost half as much as the $2 grape gum, so it cost 2 / 2 = $<<2/2=1>>1.\nThus, the two packs of strawberry gum cost 7 - 2 - 1 = $<<7-2-1=4>>4.\nTherefore, each pack of strawberry gum cost 4 / 2 = $<<4/2=2>>2.\n#### 2",
+    "source_split": "test",
+    "source_row_zero_based": 504
+  },
+  "gsm8k_test_00510": {
+    "correct_answer": "525",
+    "reference_solution": "January, March, and May have 31 days, February has 28, and April and June have 30, and Andy's birthday is on the 19th day of July. So there are 3 * 31 days + 28 + 2 * 30 days + 19 days = 93 days + 28 + 60 days + 19 days = <<3*31+28+2*30+19=200>>200 days until Andy's birthday.\nHe wants to lose 30 lbs. At 3500 calories per pound, this is 30 * 3500 = <<30*3500=105000>>105,000 calories total,\nTo reach his goal, he will have to burn 105,000 calories / 200 days = <<105000/200=525>>525 calories per day more than he consumes.\n#### 525",
+    "source_split": "test",
+    "source_row_zero_based": 510
+  },
+  "gsm8k_test_00514": {
+    "correct_answer": "90000",
+    "reference_solution": "Since the house costs 3 times as much as the lot, the ratio of lot price to the house price is 1 : 3. This also means 1/4 of the cost is for the lot and 3/4 of the cost is for the house.\nThe cost of the house is 3/4 of the total cost, which is $120,000. 3/4 * $120,000 = $<<3/4*120000=90000>>90,000.\n#### 90000",
+    "source_split": "test",
+    "source_row_zero_based": 514
+  },
+  "gsm8k_test_00530": {
+    "correct_answer": "36",
+    "reference_solution": "For 2 weeks, he spent 5 hours each for a total of 5*2 = <<5*2=10>>10 hours\nIn another week, he spent 6 hours; which gives a total of 10+6 = <<10+6=16>>16 hours\n2+1 = <<2+1=3>>3 weeks have been accounted for\nHe tracked 8 weeks so there are 8-3 = <<8-3=5>>5 weeks left\nHe spent 4 hours each week for 5 weeks for a total of 4*5 = <<4*5=20>>20 hours\nThe total across the 8 weeks is: 16+20 = <<16+20=36>>36 hours\n#### 36",
+    "source_split": "test",
+    "source_row_zero_based": 530
+  },
+  "gsm8k_test_00531": {
+    "correct_answer": "66",
+    "reference_solution": "At the first stop, 5 * 8 = <<5*8=40>>40 passengers get on the bus.\nAfter the first stop the bus has ( 48 - 8 ) + 40 = <<48-8+40=80>>80 passengers.\nAt the second stop, 21 / 3 = <<21/3=7>>7 passengers get on the bus.\nAfter the second stop there are ( 80 - 21 ) + 7 = <<80-21+7=66>>66 passengers.\n#### 66",
+    "source_split": "test",
+    "source_row_zero_based": 531
+  },
+  "gsm8k_test_00572": {
+    "correct_answer": "100",
+    "reference_solution": "The first flower shop needs 20 x 4 = <<20*4=80>>80 roses every month.\nThe second flower shop needs 15 x 4= <<15*4=60>>60 roses every month.\nThe third flower shop needs 30 x 4 = <<30*4=120>>120 roses every month.\nSo the total number of roses that all the flower shop needs every month is 120 + 80 + 60 = <<120+80+60=260>>260.\nThe total roses Ford grows every month is 40 x 4 = <<40*4=160>>160\nTherefore, the total number of roses he lacks is 260 - 160 = <<260-160=100>>100 to supply all the flower shops every month.\n#### 100",
+    "source_split": "test",
+    "source_row_zero_based": 572
+  },
+  "gsm8k_test_00587": {
+    "correct_answer": "30",
+    "reference_solution": "If the total number of jelly beans is 4500, there must be 1500 blue jelly beans\n4500/3= <<4500/3=1500>>1500\n1500/100= <<1500/100=15>>15 jelly beans (1% of blue jelly beans)\n1500+15= <<1500+15=1515>>1515 Green Jelly beans\n1500-15= <<1500-15=1485>>1485 Red Jelly beans\n1515-1485= <<1515-1485=30>>30 jelly beans difference between red and green\n#### 30",
+    "source_split": "test",
+    "source_row_zero_based": 587
+  },
+  "gsm8k_test_00594": {
+    "correct_answer": "42",
+    "reference_solution": "He eats 200/100=<<200/100=2>>2 cups per day\nSo that means he gets 2*3=<<6=6>>6 grams of protein per day\nSo he gets 6*7=<<6*7=42>>42 grams of protein per week\n#### 42",
+    "source_split": "test",
+    "source_row_zero_based": 594
+  },
+  "gsm8k_test_00598": {
+    "correct_answer": "69",
+    "reference_solution": "He has $2 in quarters because 8 times .25 equals <<8*.25=2>>2.\nHe has $.6 in dimes because 6 times .1 equals <<6*.1=.6>>.6\nHe has $.7 in nickels because 14 times .05 equals .7\nHe has $.15 in pennies because 15 times .01 equals <<15*.01=.15>>.15\nHe has $3.65 because 2 plus .6 plus .7 plus .15 equals $<<2+.6+.7+.15=3.45>>3.45\nHe can buy 69 gum balls because 3.65 divided by .05 equals 69\n#### 69",
+    "source_split": "test",
+    "source_row_zero_based": 598
+  },
+  "gsm8k_test_00644": {
+    "correct_answer": "29",
+    "reference_solution": "Steve's wife is 60+4=<<60+4=64>>64 years old.\nSteve's son is 64/2=<<64/2=32>>32 years old.\nHis wife is 32-3=<<32-3=29>>29 years old.\n#### 29",
+    "source_split": "test",
+    "source_row_zero_based": 644
+  },
+  "gsm8k_test_00661": {
+    "correct_answer": "44",
+    "reference_solution": "The coffee he bought was 5*.2=$<<5*.2=1>>1 more expensive per pound than what he normally buys\nSo it cost 5+1=$<<5+1=6>>6 per pound\nHe goes through 1*7=<<1*7=7>>7 pounds of coffee a week\nSo he paid 6*7=$<<6*7=42>>42 on coffee\nThat means his total bill was 42+2=$<<42+2=44>>44\n#### 44",
+    "source_split": "test",
+    "source_row_zero_based": 661
+  },
+  "gsm8k_test_00682": {
+    "correct_answer": "80",
+    "reference_solution": "Without the lace trim, the dress is 140cm full length – 20cm lace trim = <<140-20=120>>120cm.\nLet's assume the dress was originally x cm in length.\nHalf the original length is x/2.\nAdding the original length and the extended length, which is x+x/2 = 120\n3/2x = 120\nThe orginal length is x= 80 cm\n#### 80",
+    "source_split": "test",
+    "source_row_zero_based": 682
+  },
+  "gsm8k_test_00723": {
+    "correct_answer": "160",
+    "reference_solution": "Before sending the chairs and baby chairs to the carpenter the restaurant had 170 + 23 = <<170+23=193>>193 chairs.\nThey sent 20 + 13 = <<20+13=33>>33 chairs to the carpenter.\nNow, they have 193 - 33 = <<193-33=160>>160 chairs left.\n#### 160",
+    "source_split": "test",
+    "source_row_zero_based": 723
+  },
+  "gsm8k_test_00725": {
+    "correct_answer": "25",
+    "reference_solution": "If the cat takes 30 minutes to eat the sausages, the dog takes 2/3*30 = <<30*2/3=20>>20 minutes.\nThe total amount of time the cat and the dog take to eat the sausages is 20+30 = <<20+30=50>>50 minutes.\nThe average time in minutes that the two take to eat the sausages is 50/2 = <<50/2=25>>25 minutes.\n#### 25",
+    "source_split": "test",
+    "source_row_zero_based": 725
+  },
+  "gsm8k_test_00732": {
+    "correct_answer": "87",
+    "reference_solution": "If Dora's age is 15, her father, with eight more than twice Dora's age, is eight more than 15*2 = <<15*2=30>>30 years.\nThis means Dora's father is 30+8 = <<30+8=38>>38 years old.\nTogether, Dora and her father have a total age of 38+15 =<<38+15=53>>53.\nDora's mother is four years younger than Dora's father, meaning Dora's mother is 38-4 = 34 years old.\nAltogether, Dora's family has a total age of 53+34 = <<53+34=87>>87 years.\n#### 87",
+    "source_split": "test",
+    "source_row_zero_based": 732
+  },
+  "gsm8k_test_00735": {
+    "correct_answer": "50",
+    "reference_solution": "Candidate A got 100 x 20/100 = <<100*20/100=20>>20 votes.\nCandidate B got 20 x 50/100 = <<20*50/100=10>>10 more votes than candidate A.\nThus, candidate B got 20 + 10 = <<20+10=30>>30 votes.\nCandidate A and B have 20 + 30 = <<20+30=50>>50 votes together.\nTherefore, candidate C got 100 - 50 = <<100-50=50>>50 votes.\n#### 50",
+    "source_split": "test",
+    "source_row_zero_based": 735
+  },
+  "gsm8k_test_00741": {
+    "correct_answer": "28",
+    "reference_solution": "The total number of birds scared away after he threw the stone at them is 1/3 * 12 = <<1/3*12=4>>4 birds.\nThe total number of birds remaining is 12 - 4 = <<12-4=8>>8 birds.\nIf 20 more birds joined, the total number of birds in the backyard will become 8 + 20 = <<8+20=28>>28 birds.\n#### 28",
+    "source_split": "test",
+    "source_row_zero_based": 741
+  },
+  "gsm8k_test_00746": {
+    "correct_answer": "28",
+    "reference_solution": "The two adults pay $26 x 2 = $<<26*2=52>>52 for the first amusement park.\nWhile the two children's tickets cost $12 x 2 = $<<12*2=24>>24 for the first amusement park.\nSo, they will pay a total of $52 + $24 = $<<52+24=76>>76 for the first amusement park.\nThe two adults pay $14 x 2 = $<<14*2=28>>28 for the second amusement park.\nWhile the two children's tickets for the second amusement park cost $10 x 2 = $<<10*2=20>>20.\nSo, they will pay a total of $28 + $20 = $<<28+20=48>>48 for the second amusement park.\nThus, they will save $76 - $48 = $<<76-48=28>>28 if they choose the second amusement park over the first.\n#### 28",
+    "source_split": "test",
+    "source_row_zero_based": 746
+  },
+  "gsm8k_test_00773": {
+    "correct_answer": "10",
+    "reference_solution": "Brandon received 50 x 1/2 = <<50*1/2=25>>25 pencils\nSo, there were 50 -25 = <<50-25=25>>25 pencils left.\nCharlie got 25 x 3/5 = <<25*3/5=15>>15 pencils.\nThus, Anthony gave away 25 + 15 = <<25+15=40>>40 pencils.\nTherefore, Anthony kept 50 - 40 = <<50-40=10>>10 pencils.\n#### 10",
+    "source_split": "test",
+    "source_row_zero_based": 773
+  },
+  "gsm8k_test_00775": {
+    "correct_answer": "276",
+    "reference_solution": "The total number of wheels needed for all the cars is 57 cars x 4 wheels/car = <<57*4=228>>228 wheels\nThe total number of wheels needed for all the motorcycles is 73 motorcycles x 2 wheels/motorcycle = <<73*2=146>>146 wheels\nCombining the number of wheels needed for the cars and motorcycles gives a total of 228 wheels + 146 wheels = <<228+146=374>>374 wheels\nThe number of wheels left in the bag will be 650 wheels – 374 wheels = <<650-374=276>>276 wheels\n#### 276",
+    "source_split": "test",
+    "source_row_zero_based": 775
+  },
+  "gsm8k_test_00780": {
+    "correct_answer": "25",
+    "reference_solution": "For jumping on enemies, Emma earns 8 * 10 = <<8*10=80>>80 fewer points than Ava.\nFor collecting berries, Emma earns 3 * 5 = <<3*5=15>>15 fewer points than Ava.\nFor finishing the level faster, Emma earns 4 * 30 = <<4*30=120>>120 more points than Ava.\nOverall, Emma has 120 – 80 - 15 = <<120-80-15=25>>25 more points than Ava.\n#### 25",
+    "source_split": "test",
+    "source_row_zero_based": 780
+  },
+  "gsm8k_test_00782": {
+    "correct_answer": "54",
+    "reference_solution": "Each person rides his bike 3 x 5 = <<3*5=15>>15 times for 5 days.\nTogether, they ride 15+15 = <<15+15=30>>30 times for five days.\nEach person rides his bike 3 x 2 = <<3*2=6>>6 times for every day of the other two days.\nThis means each person rides 6*2 = <<6*2=12>>12 times on each day of the other two days.\nThe total for the other two days is 12+12 = <<12+12=24>>24\nFor the whole week the together ride 24+30 = <<24+30=54>>54 times\n#### 54",
+    "source_split": "test",
+    "source_row_zero_based": 782
+  },
+  "gsm8k_test_00787": {
+    "correct_answer": "25",
+    "reference_solution": "Samwell was able to sell 1/4 x 40 = <<1/4*40=10>>10 Smart TVs.\nHe was able to sell 1/8 x 40 = <<1/8*40=5>>5 analog TVs.\nSo, he was able to sell 10 + 5 = <<10+5=15>>15 Analog and Smart TVs.\nTherefore, the total number of OLED TVs that he was able to sell is 40 - 15 = <<40-15=25>>25.\n#### 25",
+    "source_split": "test",
+    "source_row_zero_based": 787
+  },
+  "gsm8k_test_00791": {
+    "correct_answer": "100",
+    "reference_solution": "At the first stop 172 people - 47 people = <<172-47=125>>125 people are on the train.\nThen 13 more people get on increasing it to 125 people + 13 people = <<13+125=138>>138 people.\nAt the next stop 138 people - 38 people = <<138-38=100>>100 people remain on the train.\n#### 100",
+    "source_split": "test",
+    "source_row_zero_based": 791
+  },
+  "gsm8k_test_00815": {
+    "correct_answer": "4",
+    "reference_solution": "Let Z be the ounces of zest Tanya uses.\nTanya uses the same amount of fragrance as zest, so she uses Z + Z = 2Z fragrance and zest.\nShe uses twice as much salt as zest, so she uses 2Z salt.\nShe uses the same amount of sugar as salt, so she uses 2Z + 2Z + 2Z = <<2+2+2=6>>6Z fragrance, zest, salt, and sugar.\nShe uses twice as much oil as salt, so she uses 2 * 2Z = <<2*2=4>>4Z oil.\nIn all, she uses 6Z + 4Z = 10Z = <<6+4=10>>10 ounces of fragrance, zest, salt, sugar, and oil.\nThus, she uses Z = 10 / 10 = <<10/10=1>>1 ounce of zest.\nThus, Tanya uses 4Z = <<4=4>>4 ounces of oil.\n#### 4",
+    "source_split": "test",
+    "source_row_zero_based": 815
+  },
+  "gsm8k_test_00816": {
+    "correct_answer": "4500",
+    "reference_solution": "The goats cost 3*500=$<<3*500=1500>>1500\nThe cows cost 2*1500=$<<2*1500=3000>>3000\nSo in total he spends 1500+3000=$<<1500+3000=4500>>4500\n#### 4500",
+    "source_split": "test",
+    "source_row_zero_based": 816
+  },
+  "gsm8k_test_00829": {
+    "correct_answer": "14000",
+    "reference_solution": "In the second week, Boris produces 8,000/2 = <<8000/2=4000>>4,000 bars of chocolate.\nIn the third week, Boris produces 8,000*3 = <<8000*3=24000>>24,000 bars of chocolate.\nIn the first three weeks, Boris produces 8,000+4,000+24,000 = <<8000+4000+24000=36000>>36,000 bars of chocolate\nIn the fourth week, Boris produces 50,000-36,000 = <<50000-36000=14000>>14,000 bars of chocolate.\n#### 14,000",
+    "source_split": "test",
+    "source_row_zero_based": 829
+  },
+  "gsm8k_test_00843": {
+    "correct_answer": "19",
+    "reference_solution": "Craig starts off with 2 * $20 = $<<2*20=40>>40.\nCraig spends 6 squirt guns * $2 = $<<6*2=12>>12 on squirt guns.\nCraig spends 3 packs of water balloons * $3 = $<<3*3=9>>9 on water balloons.\nTotal Craig has spent $12 + $9 = $<<12+9=21>>21.\nCraig has $40 - $21 = $<<40-21=19>>19 remaining.\n#### 19",
+    "source_split": "test",
+    "source_row_zero_based": 843
+  },
+  "gsm8k_test_00856": {
+    "correct_answer": "7",
+    "reference_solution": "Mr. Jackson will need 27 x 2 = <<27*2=54>>54 glue sticks.\nDivide the number of glue sticks by the amount in each pack, 54 / 8 = <<54/8=6.75>>6.75 packs.\nSince Mr. Jackson must buy whole packs, you must round 6.75 up to the next highest whole number, 7.\nMr. Jackson must buy 7 packs of glue sticks.\n#### 7",
+    "source_split": "test",
+    "source_row_zero_based": 856
+  },
+  "gsm8k_test_00876": {
+    "correct_answer": "41",
+    "reference_solution": "First find the number of multiple-choice questions Amy gets right: 80% * 10 questions = <<80*.01*10=8>>8 questions\nThen find the number of true/false questions she gets right: 90% * 20 questions = <<90*.01*20=18>>18 questions\nNow add those two numbers to find the number of 1-point questions she answered correctly: 8 questions + 18 questions = <<8+18=26>>26 questions. This is also the number of points she got, since each question is worth 1 point.\nNow find the number of 5-point questions Amy answered correctly: 5 questions * 60% = <<5*60*.01=3>>3 questions\nNow multiply that number by the number of points per question: 3 questions * 5 points/question = <<3*5=15>>15 points\nNow add the points from the 1-point and 5-point questions: 26 points + 15 points = <<26+15=41>>41 points\n#### 41",
+    "source_split": "test",
+    "source_row_zero_based": 876
+  },
+  "gsm8k_test_00890": {
+    "correct_answer": "25",
+    "reference_solution": "There are 100 x 1/4 = <<100*1/4=25>>25 indoor plants.\nSo, 100 - 25 = <<100-25=75>>75 plants are not indoor plants.\nThere are 75 x 2/3 = <<75*2/3=50>>50 outdoor plants.\nAnd 75 - 50 = <<75-50=25>>25 flowering plants.\nThus, 25/100 x 100% = 25% of the plants are flowering plants.\n#### 25",
+    "source_split": "test",
+    "source_row_zero_based": 890
+  },
+  "gsm8k_test_00894": {
+    "correct_answer": "26",
+    "reference_solution": "At Kamala's Tasha made three times what she made mowing Joe's lawn, which gives 3 * 6 = <<3*6=18>>18 dollars\nSince the lawn mowing sessions at Alba's were 5 times those at Joe's Tasha also made 5 * 6 = <<5*6=30>>30 dollars.\nAdding up all the money earned from lawn mowing gives 6 + 18 + 30 = <<6+18+30=54>>54 dollars\nSubtracting the lawn mowing money from the total amount gives us 80 - 54 = <<80-54=26>>26 dollars\nTasha therefore made 26 dollars selling lemonade.\n#### 26",
+    "source_split": "test",
+    "source_row_zero_based": 894
+  },
+  "gsm8k_test_00920": {
+    "correct_answer": "47",
+    "reference_solution": "Larry has 3 cats and 3 times as many dogs as cats, for 3*3=<<3*3=9>>9 dogs\nLarry has 2 fewer rabbits than his 9 dogs, for 9-2=7 rabbits\nLarry has 3 times as many fish as rabbits, for 3*7=<<7*3=21>>21 fish\nLarry has 1 /3 as many gerbils as he has fish, for 21/3= 7 gerbils\nAdding these all together, he has 9+7+21+7+3= <<9+7+21+7+3=47>>47 pets\n#### 47",
+    "source_split": "test",
+    "source_row_zero_based": 920
+  },
+  "gsm8k_test_00923": {
+    "correct_answer": "2",
+    "reference_solution": "If there are 15 cups of cinnamon tea, then there are a total of 27 – 15 = <<27-15=12>>12 cups of chamomile or mint tea.\nAs there are equal amounts of chamomile tea and mint tea, there is a total of 12 cups / 2 = <<12/2=6>>6 cups of mint tea.\nDividing these into rows shows that each row holds 6 / 3 = <<6/3=2>>2 cups of mint tea.\n#### 2",
+    "source_split": "test",
+    "source_row_zero_based": 923
+  },
+  "gsm8k_test_00945": {
+    "correct_answer": "17",
+    "reference_solution": "He swam 20*.6=<<20*.6=12>>12 miles.\nThat took him 12/2=<<12/2=6>>6 hours.\nSo he rested 6/2=<<6/2=3>>3 hours.\nHe then swam the remaining 20-12=<<20-12=8>>8 miles.\nHis pace was 2/2=<<2/2=1>>1 mph.\nSo it took him 8/1=<<8/1=8>>8 hours.\nSo in total, he took 6+3+8=<<6+3+8=17>>17 hours.\n#### 17",
+    "source_split": "test",
+    "source_row_zero_based": 945
+  },
+  "gsm8k_test_00994": {
+    "correct_answer": "2",
+    "reference_solution": "Chikote howls for 20*2=<<20*2=40>>40 seconds.\nIgneous howls for 20+40=<<20+40=60>>60 seconds.\nIn total, the combined length of time, in seconds, of the three wolves' howls is 20+40+60=<<20+40+60=120>>120 seconds.\nThus, the combined length of time, in minutes, of the three wolves' howls is 120/60=<<120/60=2>>2 minutes.\n#### 2",
+    "source_split": "test",
+    "source_row_zero_based": 994
+  },
+  "gsm8k_test_00996": {
+    "correct_answer": "3",
+    "reference_solution": "If the combined age of the children is 20, the average age of the group is 20 years / 4 = <<20/4=5>>5 years.\nHelene is twice as old as the group's average age, meaning Helene is 2 * 5 years = <<2*5=10>>10 years old.\nThe total age of the three children is 10 years + 3 years + 4 years = <<10+3+4=17>>17 years.\nWilfred's age is 20 years - 17 years = <<20-17=3>>3 years.\n#### 3",
+    "source_split": "test",
+    "source_row_zero_based": 996
+  },
+  "gsm8k_test_00998": {
+    "correct_answer": "50",
+    "reference_solution": "If each of the 100 guests brought a plate of 15 cookies, then the total number of cookies brought is 100*15 = <<100*15=1500>>1500 cookies.\nIf the next church was given 1/2 the number of cookies, then they got 1/2*1500 = <<1/2*1500=750>>750 cookies.\nIf each person in the church next door got 15 cookies, then there were 750/15 = <<750/15=50>>50 people.\n#### 50",
+    "source_split": "test",
+    "source_row_zero_based": 998
+  },
+  "gsm8k_test_00999": {
+    "correct_answer": "25",
+    "reference_solution": "Let x be the percentage of watermelon that each adult gets.\nSince each kid gets half of what each adult gets, each kid gets x/2 percent of the watermelon\nSo the watermelon gets split into 2*x and 4*(x/2) parts by percentage\nThe percentages have to sum up to 100 so 2x+2x = 100 (after simplification)\nx = 100/4 = <<100/4=25>>25, which means each adult gets 25% of the watermelon.\n#### 25",
+    "source_split": "test",
+    "source_row_zero_based": 999
+  },
+  "gsm8k_test_01022": {
+    "correct_answer": "12",
+    "reference_solution": "Let A be the number of large stuffed animals Teresa sold.\nThus, she sold 2A small stuffed animals.\nLarge stuffed animals cost 3 * 4 = $<<3*4=12>>12.\nShe earned 12A + 4 * 2A = 12A + 8A = 20A = $120 from selling stuffed animals today.\nThus, she sold A = 120 / 20 = <<120/20=6>>6 large stuffed animals today.\nTeresa sold twice as many small stuffed animals, so she sold 6 * 2 = <<6*2=12>>12 small stuffed animals today.\n#### 12",
+    "source_split": "test",
+    "source_row_zero_based": 1022
+  },
+  "gsm8k_test_01066": {
+    "correct_answer": "14",
+    "reference_solution": "First find the percentage of pizzas left from the glee club: 100% - 70% = 30%\nThen multiply that percentage by the number of pizzas the glee club ordered to find the number of pizzas left: 30% * 20 pizzas = <<30*.01*20=6>>6 pizzas\nThen multiply the number of pizzas the glee club ordered by 2 to find the number the football team ordered: 20 pizzas * 2 = <<20*2=40>>40 pizzas\nThen find the percentage of pizzas left from the football team: 100% - 80% = 20%\nThen multiply that percentage by the number of pizzas the football team ordered to find the number of pizzas left: 20% * 40 pizzas = <<20*.01*40=8>>8 pizzas\nThen add the number of pizzas left from each group to find the total number left: 8 pizzas + 6 pizzas = <<8+6=14>>14 pizzas\n#### 14",
+    "source_split": "test",
+    "source_row_zero_based": 1066
+  },
+  "gsm8k_test_01097": {
+    "correct_answer": "480",
+    "reference_solution": "There were 20 private cars * 3 people = <<20*3=60>>60 people.\nThere were 12 buses * 35 people = <<12*35=420>>420 people.\nTotal inside the church was 60 people + 420 people = <<60+420=480>>480 people.\n#### 480",
+    "source_split": "test",
+    "source_row_zero_based": 1097
+  },
+  "gsm8k_test_01102": {
+    "correct_answer": "113",
+    "reference_solution": "She charged $85.00 on her card and just returned a $15.00 purchase so right now, her credit card has 85-15 = $<<85-15=70.00>>70.00 balance\nThe frying pan is 20% off of $20.00 so .20*20.00 = $<<20*.01*20=4.00>>4.00\nThe frying pan costs $20.00 and the discount price is $4.00 so the new price is 20-4=$<<20-4=16.00>>16.00\nThe towel set is 10% off of $30.00 so .10*30 = $<<10*.01*30=3.00>>3.00\nThe towel set costs $30.00 and the discount price is $3.00 so the new price is 30-3= $<<30-3=27.00>>27.00\nHer new purchases total 16+27 = $$<<16+27=43.00>>43.00\nAfter the return, her card balance was $70.00 and she just added $43.00 in purchases so her new balance is 70+43 = $<<70+43=113.00>>113.00\n#### 113",
+    "source_split": "test",
+    "source_row_zero_based": 1102
+  },
+  "gsm8k_test_01106": {
+    "correct_answer": "5",
+    "reference_solution": "The 100-centimeter ribbon is cut into 4 equal parts in pieces of 100 / 4 = <<100/4=25>>25 cm\nFrom each piece of 25 cm, he gets 5 equal parts of 25 / 5 = <<25/5=5>>5 cm each.\n#### 5",
+    "source_split": "test",
+    "source_row_zero_based": 1106
+  },
+  "gsm8k_test_01119": {
+    "correct_answer": "18",
+    "reference_solution": "Megan took 2 hours longer than Amalia to do her work, a total of 4+2 = 6 hours.\nAmalia and Megan's total time to finish their work is 6+4 = <<6+4=10>>10 hours.\nIf Amalia took 4 hours to mow the lawn, and Dior took 4 hours longer than her while doing laundry, Dior took 4+4 = <<4+4=8>>8 hours to do the laundry.\nIn total, they took 10+8 = <<10+8=18>>18 hours together doing their chores.\n#### 18",
+    "source_split": "test",
+    "source_row_zero_based": 1119
+  },
+  "gsm8k_test_01133": {
+    "correct_answer": "50",
+    "reference_solution": "On the beach, Grandma walks at a rate of 2 miles per 40 minutes, or 2/40 = 1/20 miles per minute.\nOn the sidewalk, she walks at twice the rate of speed as when she is on the sand, or 2 * 1/20 = 1/10 miles per minute.\nTo walk 1 mile on the sidewalk, it takes her 1/(1/10) = <<1/(1/10)=10>>10 minutes.\nThus, in total, it takes Grandma 40+10 = <<40+10=50>>50 minutes to walk her favorite route.\n#### 50",
+    "source_split": "test",
+    "source_row_zero_based": 1133
+  },
+  "gsm8k_test_01138": {
+    "correct_answer": "700",
+    "reference_solution": "Animals were brought to the farm for three weeks, which is 3*7 = <<3*7=21>>21 days.\nThe number of cows brought in by Milkie is 21*20 = <<21*20=420>>420 cows\nThe number of chickens brought in by Broilers is 10*21 = <<10*21=210>>210 chickens.\nThe total number of animals on the farm is 50+20+210+420 = <<50+20+210+420=700>>700 animals\n#### 700",
+    "source_split": "test",
+    "source_row_zero_based": 1138
+  },
+  "gsm8k_test_01139": {
+    "correct_answer": "1",
+    "reference_solution": "He orders 4 packs of bagels and each pack costs $10.00 so that's 4*10 = $<<4*10=40.00>>40.00\nHe orders 4 packs at $40.00 and receives a 10% discount so his discount is 40*.10 = $4.00\nThe bagels cost $40.00 and he has a $4.00 discount making his total 40-4 = $<<40-4=36.00>>36.00\nEach pack of bagels has 9 bagels per pack and he orders 4 packs so that's 9*4 = <<9*4=36>>36 bagels\nHis order total was $36.00 and there are 36 bagels so each bagel costs 36/36 = $<<36/36=1.00>>1.00\n#### 1",
+    "source_split": "test",
+    "source_row_zero_based": 1139
+  },
+  "gsm8k_test_01148": {
+    "correct_answer": "9",
+    "reference_solution": "Chatty prepared 3 dozen x 12 eggs/dozen = <<3*12=36>>36 eggs.\nSince all four children receive the same number of eggs, each child gets 36 eggs / 4 children = <<36/4=9>>9 eggs/child\n#### 9",
+    "source_split": "test",
+    "source_row_zero_based": 1148
+  },
+  "gsm8k_test_01157": {
+    "correct_answer": "3",
+    "reference_solution": "If Isabel is 7 feet tall, and Ned is two feet shorter than Isabel, then Ned is 7-2=<<7-2=5>>5 feet tall.\nIf Carl is one foot taller than Ned, then Carl is 5+1=<<5+1=6>>6 feet tall.\nCarl's cane is half as long as he is tall, or 6/2=<<6/2=3>>3 feet long.\n#### 3",
+    "source_split": "test",
+    "source_row_zero_based": 1157
+  },
+  "gsm8k_test_01188": {
+    "correct_answer": "24",
+    "reference_solution": "When Digimon came out John would have been 28-20=<<28-20=8>>8\nSo Jim was 8/2=<<8/2=4>>4 years old\nThat means John is now 4+20=<<4+20=24>>24\n#### 24",
+    "source_split": "test",
+    "source_row_zero_based": 1188
+  },
+  "gsm8k_test_01211": {
+    "correct_answer": "448",
+    "reference_solution": "First medicine = <<14=14>>14 mL\nSecond medicine = 3 * 14 = <<3*14=42>>42 mL\nOne dose = 14 + 42 = <<14+42=56>>56 mL\nEight doses = 8 * 56 = <<8*56=448>>448 mL\nEight doses of Saanvi's medicine contained 448 mL of medicine.\n#### 448",
+    "source_split": "test",
+    "source_row_zero_based": 1211
+  },
+  "gsm8k_test_01216": {
+    "correct_answer": "20",
+    "reference_solution": "If the number of passengers increased by 3/4 times the number that entered the bus on the first station, 3/4 * 40 people = <<3/4*40=30>>30 people entered the bus on the second station.\nAfter the second station, the number of people on the bus was 20 people initially on the bus + 40 who entered at the first station + 30 who entered at the second station= <<20+40+30=90>>90 people.\nThe number of people doubled at the third station, which is 90 people * 2 = <<90*2=180>>180 people.\nIf the bus has a capacity of 200, the number of people required to fill the bus is 200 people - 180 people = <<200-180=20>>20 people\n#### 20",
+    "source_split": "test",
+    "source_row_zero_based": 1216
+  },
+  "gsm8k_test_01231": {
+    "correct_answer": "70",
+    "reference_solution": "Sally's total score is 50 + 80 + 80 + 60 + 40 + 90 + 100 + 70 + 60 = <<50+80+80+60+40+90+100+70+60=630>>630.\nHer mean score is 630 / 9/quizzes = <<630/9=70>>70/quiz.\n#### 70",
+    "source_split": "test",
+    "source_row_zero_based": 1231
+  },
+  "gsm8k_test_01233": {
+    "correct_answer": "81",
+    "reference_solution": "From the 60 apples that Walter bought, he ate 2/5*60=<<2/5*60=24>>24 apples\nThe number of apples remaining was 60-24=<<60-24=36>>36\nWalter gave 25/100*36=<<25/100*36=9>>9 apples to his sister.\nHe remained with 36-9=<<36-9=27>>27 apples.\nHe then sold the apples for 27*$3=$<<27*3=81>>81 to his uncle.\n#### 81",
+    "source_split": "test",
+    "source_row_zero_based": 1233
+  },
+  "gsm8k_test_01235": {
+    "correct_answer": "60",
+    "reference_solution": "There are 24 hours in each day, so he has been traveling for a total of 3*24 = <<24*3=72>>72 hours\nAt a rate of 50km/hr he has covered 50*72 = <<50*72=3600>>3600 km\n3600km as a percentage of 6000km is (3600/6000)*100% = 60%\n#### 60",
+    "source_split": "test",
+    "source_row_zero_based": 1235
+  },
+  "gsm8k_test_01242": {
+    "correct_answer": "20",
+    "reference_solution": "If half of the hats are red, there are 1/2*100= <<1/2*100=50>>50 red hats.\nThe remaining number of hats which are not red is 100-50 = <<100-50=50>>50\n3/5 of the remaining hats are blue, a total of 3/5*50 = <<3/5*50=30>>30 hats\nIf the rest of the remaining hats are white, then there are 50-30 = <<50-30=20>>20 white hats.\n#### 20",
+    "source_split": "test",
+    "source_row_zero_based": 1242
+  },
+  "gsm8k_test_01265": {
+    "correct_answer": "36",
+    "reference_solution": "Tim is going to make one gallon twice as tart as the others and each gallon needs 1 cup of juice. So he needs 2*1 = <<2*1=2>>2 cups for the tart batch\nIn addition, he will make 4 regular gallons of lemonade, which each need 1 cup juice so 4*1 = <<4*1=4>>4 cups total\nAll total he will need 2 + 4 = <<2+4=6>>6 cups of juice\nEach cup requires 6 lemons each and he needs 6 cups of juice so 6 * 6 = <<6*6=36>>36 lemons needed\n#### 36",
+    "source_split": "test",
+    "source_row_zero_based": 1265
+  },
+  "gsm8k_test_01271": {
+    "correct_answer": "43",
+    "reference_solution": "There are 54 red candies and twice that amount of orange candies for a total of 54*2 = <<54*2=108>>108 candies\nThe yellow candies are half the amount of the 54 red candies so there are 54/2 = <<54/2=27>>27 candies\nAll total there are 54 red candies, 108 orange candies and 27 yellow candies so 54+108+27 = <<54+108+27=189>>189 candies\nThe bag has 232 candies and the red, orange and yellow candies total 189 pieces so there are 232-189 = <<232-189=43>>43 pink candies\n#### 43",
+    "source_split": "test",
+    "source_row_zero_based": 1271
+  },
+  "gsm8k_test_01294": {
+    "correct_answer": "36",
+    "reference_solution": "The cost of a T-shirt after 50% is taken off of the original price is $8 * 0.50 = $<<8*0.50=4>>4\nThe total cost of the T-shirts is $8 + $4 = $<<8+4=12>>12\nThe amount of money taken off from the original price of the shoes is $40 * 0.40 = $<<40*0.4=16>>16\nThe cost of the shoes after the sale is $40 - $16 = $<<40-16=24>>24\nThe total amount of money Jake spends at the store is $12 + $24 = $<<12+24=36>>36\n#### 36",
+    "source_split": "test",
+    "source_row_zero_based": 1294
+  },
+  "gsm8k_test_01309": {
+    "correct_answer": "2280",
+    "reference_solution": "Kim raises 320+430=<<320+430=750>>750 dollars.\nMaryam raises 400+300=<<400+300=700>>700 dollars.\nThey raise 750+430+400+700=<<750+430+400+700=2280>>2280 dollars.\n#### 2280",
+    "source_split": "test",
+    "source_row_zero_based": 1309
+  },
+  "gsm8k_test_01317": {
+    "correct_answer": "5",
+    "reference_solution": "Let C be the number of chickens.\nThere are 20-C cows.\nThe cows have 4*(20-C) legs.\nThe cows have 2C legs.\nThe total number of legs is 2C+4(20-C)=70.\n2C+80-4C=70\n2C=10\nC=<<5=5>>5\n#### 5",
+    "source_split": "test",
+    "source_row_zero_based": 1317
+  }
+}

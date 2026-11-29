@@ -1,0 +1,33 @@
+{
+  "scope": "20-question v2 development pass; not final evaluation",
+  "source": "Original JSON logs in the user-uploaded archive",
+  "questions": 20,
+  "solver_correct": 19,
+  "team_correct": 18,
+  "errors_corrected": 0,
+  "errors_introduced": 1,
+  "revision_requests": 1,
+  "recorded_model_calls": 41,
+  "native_token_usage_totals": {
+    "input_tokens": 10630,
+    "visible_output_tokens": 3234,
+    "thinking_tokens": 0,
+    "total_tokens": 13864
+  },
+  "sum_recorded_api_seconds": 172.9775,
+  "timing_note": "Sum of per-call client timers; excludes between-question pauses and is not total wall-clock time.",
+  "requested_model": "gemini-3.1-flash-lite",
+  "resolved_models": [
+    "gemini-3.1-flash-lite"
+  ],
+  "max_output_tokens_per_call": 4096,
+  "prompt_version": "v2-calculation-first",
+  "prompt_sha256": {
+    "solver": "913fac0d4ec3254e37ae1590204699940d037d4a44e7c8a4bdabd78bd46531c7",
+    "checker": "4e9778b7f5f767eb35c19251c6d1c7da4086ed579774a99062b4fec2e951af0b",
+    "reviser": "872fe261ecaecf88f5b621aaf594d4a3a9879c72fd99762d94223a3ba144cdfc"
+  },
+  "raw_logs_preserved": 29,
+  "failed_early_pilot_logs_preserved": 1,
+  "final_evaluation_runs_present": 0
+}

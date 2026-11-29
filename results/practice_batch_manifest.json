@@ -1,0 +1,126 @@
+{
+  "selection_rule": "Exactly the 20 files listed in Saiyada's uploaded console transcript for the complete v2 development pass. Earlier pilot, Solver-only, and failed connection records remain in outputs but are not counted as additional unique batch questions. No correctness-based selection.",
+  "runs": [
+    {
+      "question_id": "gsm8k_train_00015",
+      "index": 0,
+      "file": "outputs/dev_00_20261126T222420284084Z.json",
+      "sha256": "31d19d689f7895f9e833468977124608fcbf36c5f969f59fb7f238634a1f1cc9"
+    },
+    {
+      "question_id": "gsm8k_train_00961",
+      "index": 1,
+      "file": "outputs/dev_01_20261126T222442134107Z.json",
+      "sha256": "acd8e42a02e357c7ec23d22013720d97eab18ba17197a481767531da3aad7492"
+    },
+    {
+      "question_id": "gsm8k_train_00966",
+      "index": 2,
+      "file": "outputs/dev_02_20261126T222542323910Z.json",
+      "sha256": "6bba5d3eebe95319a2cfaf0b2f19d1dee4fea9f5ee21182edca7442b3248ae42"
+    },
+    {
+      "question_id": "gsm8k_train_01290",
+      "index": 3,
+      "file": "outputs/dev_03_20261126T222608074641Z.json",
+      "sha256": "b71b6009e49c2282d45037df867619303795516e674470547109380a30fb345c"
+    },
+    {
+      "question_id": "gsm8k_train_01578",
+      "index": 4,
+      "file": "outputs/dev_04_20261126T222645977748Z.json",
+      "sha256": "cd81457c6dded31ec0ac3a2bf701207c4bdb6c868efda2fc1dca4822e84138e8"
+    },
+    {
+      "question_id": "gsm8k_train_02040",
+      "index": 5,
+      "file": "outputs/dev_05_20261126T222717419070Z.json",
+      "sha256": "544fdae243ca3a950e96a48881b7a668622fd93f86898c5f4b4e98df12ae7c40"
+    },
+    {
+      "question_id": "gsm8k_train_02296",
+      "index": 6,
+      "file": "outputs/dev_06_20261126T222740069448Z.json",
+      "sha256": "a81398318164689b12a9aca13fcf1a2b4b9005c2364675ae0d955618b96ef9d2"
+    },
+    {
+      "question_id": "gsm8k_train_02408",
+      "index": 7,
+      "file": "outputs/dev_07_20261126T222805021242Z.json",
+      "sha256": "551ad6375073a44a7fc0202746fe657f727e4432b6a39cbc7628d870f8fd4969"
+    },
+    {
+      "question_id": "gsm8k_train_02829",
+      "index": 8,
+      "file": "outputs/dev_08_20261126T222830477940Z.json",
+      "sha256": "b736e81575fb35711eedf7d935b95aae641eea5a53696a7698066c8bab7223e2"
+    },
+    {
+      "question_id": "gsm8k_train_02844",
+      "index": 9,
+      "file": "outputs/dev_09_20261126T222854640114Z.json",
+      "sha256": "f7ed86ad1c892156768a72514647aba274e18e7bf7475a8e6e3157fd4bc70477"
+    },
+    {
+      "question_id": "gsm8k_train_03502",
+      "index": 10,
+      "file": "outputs/dev_10_20261126T222928734274Z.json",
+      "sha256": "660b07ede1bf879d0b617c6eed9fb678c7b57d0e76476bd3fd3cb15c1318d892"
+    },
+    {
+      "question_id": "gsm8k_train_04163",
+      "index": 11,
+      "file": "outputs/dev_11_20261126T222954359878Z.json",
+      "sha256": "1afe2c4e470d61ed788335b29bf01d07d62fde0893d087c47e2888fa907c21ea"
+    },
+    {
+      "question_id": "gsm8k_train_04503",
+      "index": 12,
+      "file": "outputs/dev_12_20261126T223023138430Z.json",
+      "sha256": "02596e39b069f1c7ffe5b3fd9deb2282d4667797e3e8738aece5bbfa84c3eee2"
+    },
+    {
+      "question_id": "gsm8k_train_04781",
+      "index": 13,
+      "file": "outputs/dev_13_20261126T223047962409Z.json",
+      "sha256": "5651b80467b14a75c2f8eb75de365cb1aa5141421f785809e78ca1bcd9fb6079"
+    },
+    {
+      "question_id": "gsm8k_train_05084",
+      "index": 14,
+      "file": "outputs/dev_14_20261126T223130695166Z.json",
+      "sha256": "b36db133da6ef5261d3dd9c05f5f7be2287ad1f2da792754481deb507b2ee528"
+    },
+    {
+      "question_id": "gsm8k_train_05596",
+      "index": 15,
+      "file": "outputs/dev_15_20261126T223155675387Z.json",
+      "sha256": "81aa1c6a080187711fce851e70e07d674b5dce98d03e47e231f5105a41f6930b"
+    },
+    {
+      "question_id": "gsm8k_train_06399",
+      "index": 16,
+      "file": "outputs/dev_16_20261126T223222812098Z.json",
+      "sha256": "66679851b5e9cfa3b353d6a6f89617ca018bc6bb547d4f5af55b72bef72aae77"
+    },
+    {
+      "question_id": "gsm8k_train_06597",
+      "index": 17,
+      "file": "outputs/dev_17_20261126T223246596272Z.json",
+      "sha256": "3d1d0c2aab24db7fde8f77efbfbfd6740548d3975f92843badff4c925a303504"
+    },
+    {
+      "question_id": "gsm8k_train_06815",
+      "index": 18,
+      "file": "outputs/dev_18_20261126T223311927484Z.json",
+      "sha256": "c4bd03450f5c64266ff0ed2ecd982e5fc3db1bf021b7d69e22c5dee09e35de26"
+    },
+    {
+      "question_id": "gsm8k_train_07422",
+      "index": 19,
+      "file": "outputs/dev_19_20261126T223334251739Z.json",
+      "sha256": "2faa22e66cf8438e561ece099fc5bbed08df43c319660dc64c0aeb99a463d937"
+    }
+  ],
+  "original_uploaded_zip_sha256": "1febbd1684f4cfd208006ae0cf46cec748b30cd4bdd08e1731532e7382cef376"
+}
