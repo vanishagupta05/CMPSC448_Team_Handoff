@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "split": "evaluation",
+  "trial": "trial_01",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "max_output_tokens": 4096,
+  "prompt_version": "v2-calculation-first",
+  "question_count": 100,
+  "questions_sha256": "31ee3be79d0d820cfd01e204fc124be7debe239bf1483f84799525f710bd9c84",
+  "agents_sha256": "83eb00a65d96f1357a25c3f6fdf1d17638ba8eb38fb1e8efdbbcacb61bfbdc88",
+  "client_sha256": "df87abf422bc5748682cb88d731175a1374b64874d2b7dbee64312fe552f2f4f",
+  "comparisons_sha256": "4371563d1a48055eeb55b4f7adcc549fba9b798c3c787ddb4f1c02f2a287343f",
+  "answer_once": "answer_once",
+  "self_review": "self_review"
+}

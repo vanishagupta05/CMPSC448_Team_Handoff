@@ -11,11 +11,14 @@ Self-review uses model.complete_json(...) for each of its one or two requests.
 Rerun the same command to resume. Give Member 3 results.jsonl (one record per
 question and approach) or results.csv (the same data with separate columns).
 The trial folder also contains records/ (full call logs) and manifest.json.
+The default evaluation trial is saved in results/final_experiment/.
 Both solutions have answer and explanation fields. On team rows needs_revision
 is the Checker's boolean vote; null means no vote was recorded or applicable.
 Blank final answers mean pending or failed; consult status. API time excludes
 pauses. Each method includes the shared Solver cost; count physical requests
 from records/ only, where each attempt appears once.
+HTTP 503 responses get up to three retries per step per invocation, after
+10, 20 and 40 seconds. Every attempt counts toward --max-calls.
 """
 
 import argparse
@@ -49,6 +52,10 @@ METHODS = ("answer_once", "self_review", "team")
 
 class Pause(Exception):
     """Stop this invocation, preserving unfinished work for the next invocation."""
+
+
+class ServiceUnavailable(Pause):
+    """The provider rejected this attempt with HTTP 503."""
 
 
 class ComparisonError(ValueError):
@@ -138,7 +145,7 @@ class Session:
         self.stopping = True
         print("\nStopping after the current request is saved.", file=sys.stderr, flush=True)
 
-    def before_call(self):
+    def before_call(self, retry_delay=0):
         if self.stopping:
             raise Pause("Stopped by user.")
         if self.max_calls is not None and self.new_calls >= self.max_calls:
@@ -148,7 +155,9 @@ class Session:
             if not key.strip():
                 raise Pause("A Gemini API key is required for live requests.")
             self.client = ModelClient("gemini", MODEL, key, TOKEN_CAP)
-        time.sleep(max(0, self.last_start + self.interval - time.monotonic()))
+        if retry_delay:
+            print(f"Gemini returned HTTP 503. Retrying this request in {retry_delay}s.", flush=True)
+        time.sleep(max(retry_delay, self.last_start + self.interval - time.monotonic()))
         if self.stopping:
             raise Pause("Stopped by user.")
         self.last_start = time.monotonic()
@@ -182,7 +191,15 @@ class RecordedModel:
             if previous["status"] != "rejected":
                 raise ValueError(previous["error"])
 
-        self.session.before_call()
+        for delay in (0, 10, 20, 40):
+            self.session.before_call(delay)
+            try:
+                return self.send_attempt(request)
+            except ServiceUnavailable:
+                continue
+        raise Pause("Gemini still returned HTTP 503 after three retries.")
+
+    def send_attempt(self, request):
         entry = {"step": self.position, "started_at": now(), "status": "in_flight",
                  "request": deepcopy(request)}
         self.calls.append(entry)
@@ -190,7 +207,8 @@ class RecordedModel:
         client = self.session.client
         old_count = len(client.calls)
         try:
-            value = client.complete_json(role, instructions, payload, schema)
+            value = client.complete_json(request["role"], request["instructions"],
+                                         request["input"], request["schema"])
             entry.update(status="completed", output=deepcopy(value))
             return value
         except Exception as error:
@@ -198,6 +216,8 @@ class RecordedModel:
             entry.update(status="error", error=message)
             if re.match(r"AI service HTTP (400|401|403|404|429|5\d\d):", message):
                 entry["status"] = "rejected"
+                if message.startswith("AI service HTTP 503:"):
+                    raise ServiceUnavailable(message) from error
                 raise Pause(message) from error
             if "AI connection failed or timed out" in message:
                 entry["status"] = "unknown"
@@ -324,6 +344,11 @@ def run(args):
         print(f"Verified {len(questions)} questions and both function signatures. No Gemini requests.")
         return 0
     directory = ROOT / "results" / "experiments" / args.split / args.trial
+    if args.split == "evaluation" and args.trial == "trial_01":
+        final_directory = ROOT / "results" / "final_experiment"
+        if directory.is_dir() and not final_directory.exists():
+            raise ValueError(f"Move {directory} to {final_directory} to resume the existing evaluation.")
+        directory = final_directory
     records = directory / "records"
     records.mkdir(parents=True, exist_ok=True)
     config = {"schema_version": 1, "split": args.split, "trial": args.trial, "provider": "gemini",
