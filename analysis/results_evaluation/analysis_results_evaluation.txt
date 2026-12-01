@@ -1,0 +1,61 @@
+=====================================================================================
+                    PROJECT EVALUATION RESULTS
+=====================================================================================
+
+1. FINAL ANSWER ACCURACY
+-------------------------------------------------------------------------------------
+Metric                              Answer Once      Self-review             Team
+Total runs                                  100              100              100
+Correct answers                              97               98               98
+Incorrect answers                             3                2                2
+Failed runs                                   0                0                0
+Unscored completed                            0                0                0
+Accuracy (%)                             97.00%           98.00%           98.00%
+
+2. ACCURACY ON THE SAME QUESTIONS
+-------------------------------------------------------------------------------------
+answer_once         Questions: 100       Correct: 97        Accuracy: 97.00%
+self_review         Questions: 100       Correct: 98        Accuracy: 98.00%
+team                Questions: 100       Correct: 98        Accuracy: 98.00%
+
+3. INITIAL-TO-FINAL ANSWER CHANGES
+-------------------------------------------------------------------------------------
+
+SELF_REVIEW
+Corrected answers: 1
+Introduced errors: 0
+Stayed correct: 97
+Stayed wrong: 2
+Missing comparisons: 0
+
+TEAM
+Corrected answers: 1
+Introduced errors: 0
+Stayed correct: 97
+Stayed wrong: 2
+Missing comparisons: 0
+
+4. API USAGE AND EFFICIENCY
+-------------------------------------------------------------------------------------
+Metric                                Answer Once      Self-review             Team
+Total API calls                               104              208              208
+Total tokens recorded                       34372            85544            72093
+Questions with token data                     100              100              100
+Questions missing token data                    0                0                0
+Total time (seconds)                       326.09           674.11           631.77
+Average calls/question                       1.04             2.08             2.08
+Average tokens (recorded only)             343.72           855.44           720.93
+Average time/question                        3.26             6.74             6.32
+
+5. TEAM CHECKER EVALUATION
+-------------------------------------------------------------------------------------
+Revisions requested: 4
+True positives: 1
+False positives: 3
+False negatives: 2
+True negatives: 94
+Excluded decisions: 0
+Precision (%): 25.00
+Recall (%): 33.33
+
+=====================================================================================
